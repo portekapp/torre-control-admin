@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Portek",
+    "slug": "torreControl",
+    "version": "1.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "torredecontrol",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.torrecontrol.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Portek utiliza la cámara para capturar fotografías del repartidor, del vehículo y de la carga como evidencia de acceso a un fraccionamiento privado. Por ejemplo, se toma una foto de la placa del vehículo y de la identificación del repartidor al registrar una solicitud de acceso.",
+        "NSUserNotificationUsageDescription": "Portek utiliza notificaciones para avisarte sobre accesos, autorizaciones, incidencias y eventos relevantes relacionados con la seguridad y control del fraccionamiento."
+      },
+      "entitlements": {
+        "aps-environment": "production"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundImage": "./assets/images/icon.png",
+        "monochromeImage": "./assets/images/icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "NOTIFICATIONS"
+      ],
+      "package": "com.torrecontrol.app"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b029c1c7-4ef6-47b5-a0bc-076cce939328"
+      }
+    }
+  }
+}
